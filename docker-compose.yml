@@ -1,0 +1,11 @@
+services:
+  auth-backend:
+    build: .
+    container_name: testtask-auth-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/data
+    environment:
+      - PORT=8000
+      - DB_PATH=/data/auth_system.db
